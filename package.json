@@ -1,0 +1,19 @@
+{
+  "name": "grupo-sensum-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de Grupo Sensum con frontend estático y backend Node.js para contacto y reCAPTCHA.",
+  "main": "server.js",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "check": "node --check server.js && node --check assets/js/app.js && node --check assets/js/config.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "nodemailer": "^6.9.14"
+  }
+}
